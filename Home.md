@@ -3,4 +3,4 @@ Welcome to the warcraft-iii-wishlist wiki!
 
 ## Abilities
 
-- Agld
+- [Gold Mine ability](Agld)
